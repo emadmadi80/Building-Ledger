@@ -1,5 +1,5 @@
 
-var K='bld-local-v1',APP_VERSION='2026.12.05-01',XC_RETURN_KEY='bld-open-xc',REC_PROMPT_QUOTA='bld-recurring-prompt-quota',LOCAL_BACKUP_TOAST_QUOTA='bld-local-backup-toast-quota',S,tab='home',CUR=null,ASK=null,IMP=null,UID=null,recPromptShown=false,recPageLoad=true;
+var K='bld-local-v1',APP_VERSION='2026.12.06-01',XC_RETURN_KEY='bld-open-xc',REC_PROMPT_QUOTA='bld-recurring-prompt-quota',LOCAL_BACKUP_TOAST_QUOTA='bld-local-backup-toast-quota',S,tab='home',CUR=null,ASK=null,IMP=null,UID=null,recPromptShown=false,recPageLoad=true;
 var CATS={util:'المرافق والخدمات الأساسية',maint:'الصيانة والإصلاحات',clean:'النظافة والأمن والعمالة',reno:'التجديدات والتشطيبات والتحسينات',garden:'الحدائق والمرافق الخارجية',admin:'الإدارة والمصروفات الأخرى'};
 var CS={util:'المرافق',maint:'الصيانة',clean:'النظافة والأمن',reno:'التجديدات',garden:'الحدائق',admin:'الإدارة'};
 var SUBS={util:['مياه','كهرباء','إنترنت'],maint:['سباكة','صيانة','مصعد','مستلزمات كهربائية','أبواب وأقفال','أدوات وخامات'],clean:['نظافة','راتب حارس','عمالة','أمن','مكافحة حشرات'],reno:['دهانات وتشطيبات','ديكور وتجميل','إضاءة'],garden:['الجراج','المدخل','المنور','الحديقة'],admin:['إدارة','أخرى']};

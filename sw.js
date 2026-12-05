@@ -1,4 +1,4 @@
-const CACHE = 'building-ledger-2026.12.05-01';
+const CACHE = 'building-ledger-2026.12.06-01';
 const APP_SHELL = [
   './',
   './index.html',
@@ -10,12 +10,12 @@ const APP_SHELL = [
   './vendor/fonts/ibm-plex-sans-arabic-400.ttf',
   './vendor/fonts/ibm-plex-sans-arabic-500.ttf',
   './vendor/fonts/ibm-plex-sans-arabic-700.ttf',
-  './styles.css?v=2026.12.05-01',
-  './backup-core.js?v=2026.12.05-01',
-  './drive-backup.js?v=2026.12.05-01',
-  './script-backup.js?v=2026.12.05-01',
-  './receipt-images.js?v=2026.12.05-01',
-  './ledger.js?v=2026.12.05-01',
+  './styles.css?v=2026.12.06-01',
+  './backup-core.js?v=2026.12.06-01',
+  './drive-backup.js?v=2026.12.06-01',
+  './script-backup.js?v=2026.12.06-01',
+  './receipt-images.js?v=2026.12.06-01',
+  './ledger.js?v=2026.12.06-01',
   './vendor/xlsx.full.min.js',
   './vendor/html2canvas.min.js',
   './vendor/jspdf.umd.min.js'
